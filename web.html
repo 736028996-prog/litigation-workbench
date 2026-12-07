@@ -527,9 +527,16 @@ body.web .trow,body.web .next{max-width:960px}
 .logi span{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .logi b{color:var(--navy);font-weight:600}
 .inv .field select,.inv .field input{width:100%}
+body,body.web{padding-top:48px}
+.project-nav{position:absolute;inset:0 0 auto;z-index:10;height:48px;display:flex;align-items:center;justify-content:flex-end;padding:0 18px;background:#fff;border-bottom:1px solid var(--line)}
+.project-nav a{padding:6px 12px;border:1px solid var(--line);border-radius:7px;color:var(--navy);font-size:13px;text-decoration:none}
+.project-nav a:hover{background:var(--bg)}
+@media(max-width:760px){.phone{height:calc(100vh - 48px);height:calc(100dvh - 48px)}}
+@media(min-width:761px){body.web .phone{height:calc(100vh - 48px);height:calc(100dvh - 48px)}}
 </style>
 </head>
 <body class="web">
+<nav class="project-nav" aria-label="项目导航"><a href="https://yexinai.com/projects/">返回项目 ↗</a></nav>
 <div class="stage">
   <div class="intro">
     <div class="logo">证</div>
